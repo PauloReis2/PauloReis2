@@ -1,4 +1,4 @@
-👋### Olá! 👋 Bem-vindo ao meu GitHub
+### Olá! 👋 Bem-vindo ao meu GitHub
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, atualmente construindo minha base sólida em programação e lógica computacional.
 
