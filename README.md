@@ -6,7 +6,7 @@ Sou de Ubá (MG) e estudante de **Análise e Desenvolvimento de Sistemas (tecnó
 
 - **Linguagem C:** strings, vetores, matrizes, struct, ponteiros, alocação dinâmica, bubble sort e busca binária
 - **Estruturas de dados em C:** TAD contador, pilha e fila circular
-- **Algoritmos e lógica de programação** — aprovado em Algoritmos com nota 10
+- **Algoritmos e lógica de programação**
 - **Git e GitHub** no dia a dia dos meus estudos
 - **Inglês básico**, estudando todos os dias
 
