@@ -1,6 +1,6 @@
-# Olá! Eu sou o Paulo Vitor Reis Paulino 👋
+# Olá! Eu sou o Paulo👋
 
-Sou de Ubá (MG) e estudante de **Análise e Desenvolvimento de Sistemas (tecnólogo)** na **UniCesumar**, polo Ubá, com conclusão prevista para março de 2029. Estou construindo minha base em programação e busco minha **primeira oportunidade em tecnologia**, com foco em **back-end** e disponibilidade para trabalho **100% remoto**.
+Sou de Ubá (MG) e estudante de **Análise e Desenvolvimento de Sistemas (tecnólogo)** na **UniCesumar**, polo Ubá, com conclusão prevista para março de 2029. Estou construindo minha base em programação e busco minha **primeira oportunidade em tecnologia**, com foco em **back-end** e disponibilidade para trabalho.
 
 ## O que estou estudando
 
